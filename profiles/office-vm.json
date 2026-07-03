@@ -1,0 +1,9 @@
+{
+  "name": "office-vm",
+  "description": "VM minimal: Word + Excel only, English-only, Shared Computer Licensing (no license count). Office-only, no WinGet, no HKCU tweaks - safe to run unattended as SYSTEM via az vm run-command. Set installDutch=true to add the Dutch language pack to both Windows and Office.",
+  "installDutch": false,
+  "office": "vm-minimal",
+  "criticalApps": [],
+  "recipes": [],
+  "applyPreferences": false
+}

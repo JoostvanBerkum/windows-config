@@ -1,0 +1,26 @@
+<!-- VM-minimal Office: Word + Excel only, Shared Computer Licensing (no license count). -->
+<!-- Use on Azure VMs / shared machines where activation must NOT consume an install slot. -->
+<Configuration>
+  <Add OfficeClientEdition="64" Channel="Current">
+    <Product ID="O365ProPlusRetail">
+      <Language ID="en-us" />
+      <Language ID="nl-nl" />
+      <ExcludeApp ID="Access" />
+      <ExcludeApp ID="Bing" />
+      <ExcludeApp ID="Groove" />
+      <ExcludeApp ID="Lync" />
+      <ExcludeApp ID="OneDrive" />
+      <ExcludeApp ID="OneNote" />
+      <ExcludeApp ID="Outlook" />
+      <ExcludeApp ID="PowerPoint" />
+      <ExcludeApp ID="Publisher" />
+      <ExcludeApp ID="Teams" />
+    </Product>
+  </Add>
+
+  <!-- Shared Computer Licensing = activation is per-session, does NOT count as an install. -->
+  <Property Name="SharedComputerLicensing" Value="1" />
+  <Property Name="SCLCacheOverride" Value="0" />
+
+  <Display Level="None" AcceptEULA="TRUE" />
+</Configuration>

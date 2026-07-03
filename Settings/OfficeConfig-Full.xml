@@ -1,0 +1,16 @@
+<!-- Full desktop Office: complete O365 suite, NORMAL licensing. -->
+<!-- Activation counts against your Microsoft 365 install limit. Use on real desktops / daily-driver machines. -->
+<Configuration>
+  <Add OfficeClientEdition="64" Channel="Current">
+    <Product ID="O365ProPlusRetail">
+      <Language ID="en-us" />
+      <Language ID="nl-nl" />
+      <ExcludeApp ID="Groove" />
+      <ExcludeApp ID="Lync" />
+    </Product>
+  </Add>
+
+  <!-- No SharedComputerLicensing property: this activates and counts as a normal install. -->
+
+  <Display Level="None" AcceptEULA="TRUE" />
+</Configuration>
