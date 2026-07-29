@@ -1,0 +1,9 @@
+{
+  "name": "office-full",
+  "description": "Desktop / daily-driver: full Office 365 (normal licensing, counts against install limit) plus the business app bundle. Run locally on a real PC (interactive user), not as SYSTEM.",
+  "installDutch": true,
+  "office": "full",
+  "criticalApps": ["Microsoft.WindowsTerminal", "Git.Git", "Google.Chrome.EXE"],
+  "recipes": ["business"],
+  "applyPreferences": true
+}
