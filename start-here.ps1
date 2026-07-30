@@ -35,7 +35,7 @@ param(
     [string]$Profile,                    # profiel-naam (bestand profiles\<naam>.json). Leeg = interactief.
     [switch]$Silent,                     # geen prompts (geen afsluitende Read-Host)
     [string]$Username = "JoostvanBerkum",
-    [string]$Branch   = "main"
+    [string]$Branch   = "v3.1"
 )
 
 # Nieuwere TLS forceren zodat downloads op oudere/kale images niet falen.

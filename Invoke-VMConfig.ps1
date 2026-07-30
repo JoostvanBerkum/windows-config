@@ -21,7 +21,7 @@ param(
     [Parameter(Mandatory)] [string]$ResourceGroup,
     [Parameter(Mandatory)] [string]$Profile,
     [string]$Username = "JoostvanBerkum",
-    [string]$Branch   = "main",
+    [string]$Branch   = "v3.1",
     [switch]$StartVM,          # start de VM eerst (indien deallocated) en wacht tot hij draait
     [switch]$DryRun            # toon de bootstrap + az-opdracht, voer NIETS uit
 )
